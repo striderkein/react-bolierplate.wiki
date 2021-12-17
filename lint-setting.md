@@ -6,7 +6,7 @@
 airbnb: アロー関数の引数が1つでも()を要求する  
 custom: 省略可能なときは()を要求しない（引数が1つのときは省略可）  
 **追記するルール**
-```
+```js
     "arrow-parens": [
       "error",
       "as-needed",
@@ -14,7 +14,7 @@ custom: 省略可能なときは()を要求しない（引数が1つのときは
 ```
 
 ## `object-curly-newline`
-```
+```js
     "object-curly-newline": [
       "error", {
         "multiline": true
@@ -24,12 +24,12 @@ custom: 省略可能なときは()を要求しない（引数が1つのときは
 
 ## `react/jsx-one-expression-per-line`
 例えば `create-react-app` で作成した `App.js` には下記のようなコードがあるが、airbnb ルールではエラーになる。
-```
+```js:App.js
 Edit <code>src/App.js</code> and save to reload.
 ```
 
 そこで下記を追加する。
-```
+```js
     "react/jsx-one-expression-per-line": [
       0,
     ],
