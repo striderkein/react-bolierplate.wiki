@@ -1,0 +1,36 @@
+# airbnb スタイルを使用するにあたって
+そのままだとやや厳格すぎる箇所があり使いにくい。カスタムするポイントをメモっておく。
+なお、以下のコードは全て `.eslintrc.js(json)` の `rules` セクションに追記するものである。
+
+## `arrow-parens`
+airbnb: アロー関数の引数が1つでも()を要求する  
+custom: 省略可能なときは()を要求しない（引数が1つのときは省略可）  
+**追記するルール**
+```
+    "arrow-parens": [
+      "error",
+      "as-needed",
+    ],
+```
+
+## `object-curly-newline`
+```
+    "object-curly-newline": [
+      "error", {
+        "multiline": true
+      }
+    ],
+```
+
+## `react/jsx-one-expression-per-line`
+例えば `create-react-app` で作成した `App.js` には下記のようなコードがあるが、airbnb ルールではエラーになる。
+```
+Edit <code>src/App.js</code> and save to reload.
+```
+
+そこで下記を追加する。
+```
+    "react/jsx-one-expression-per-line": [
+      0,
+    ],
+```
