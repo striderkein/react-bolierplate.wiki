@@ -40,4 +40,4 @@ Edit <code>src/App.js</code> and save to reload.
 [参考](https://wp-kyoto.net/refactor-react-componet-by-eslint/)
 
 ## `react/react-in-jsx-scope` -> `'off'` 7effc3d
-React v16 までのルールなのでオフ。
+`plugin:react/recommended` に含まれるルールなのだが、React v17 以降は不要なのでオフ。 [参考](https://github.com/yannickcr/eslint-plugin-react/blob/HEAD/docs/rules/react-in-jsx-scope.md)
