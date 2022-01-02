@@ -38,3 +38,6 @@ Edit <code>src/App.js</code> and save to reload.
 ## `'react/prop-types'` -> `'off'` 911a77c
 いろいろめんどいので `js` ブランチでは `'off'` でよいと判断した。 
 [参考](https://wp-kyoto.net/refactor-react-componet-by-eslint/)
+
+## `react/react-in-jsx-scope` -> `'off'` 7effc3d
+React v16 までのルールなのでオフ。
