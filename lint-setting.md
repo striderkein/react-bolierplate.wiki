@@ -34,3 +34,7 @@ Edit <code>src/App.js</code> and save to reload.
       0,
     ],
 ```
+
+## `'react/prop-types'` -> `'off'`
+いろいろめんどいので `js` ブランチでは `'off'` でよいと判断した。
+[参考](https://wp-kyoto.net/refactor-react-componet-by-eslint/)
