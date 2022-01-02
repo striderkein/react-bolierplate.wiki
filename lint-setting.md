@@ -41,3 +41,9 @@ Edit <code>src/App.js</code> and save to reload.
 
 ## `react/react-in-jsx-scope` -> `'off'` 7effc3d
 `plugin:react/recommended` に含まれるルールなのだが、React v17 以降は不要なのでオフ。 [参考](https://github.com/yannickcr/eslint-plugin-react/blob/HEAD/docs/rules/react-in-jsx-scope.md)
+
+## `arrow-body-style` -> `0`
+どれもうざいのでルールごとオフ。[参考](https://eslint.org/docs/rules/arrow-body-style)
+> "always" enforces braces around the function body
+> "as-needed" enforces no braces where they can be omitted (default)
+> "never" enforces no braces around the function body (constrains arrow functions to the role of returning an expression)
